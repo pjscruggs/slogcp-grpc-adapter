@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/pjscruggs/slogcp-grpc-adapter/v2 v2.0.0-unpublished
-	github.com/pjscruggs/slogcp/v2 v2.0.5
+	github.com/pjscruggs/slogcp/v2 v2.0.6
 	google.golang.org/grpc v1.86.0
 )
 
